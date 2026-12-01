@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://korma.equipcngroup.com/sitemap.xml
